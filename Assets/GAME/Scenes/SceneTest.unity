@@ -162,6 +162,7 @@ GameObject:
   - component: {fileID: 94783288}
   - component: {fileID: 94783287}
   - component: {fileID: 94783286}
+  - component: {fileID: 94783289}
   m_Layer: 0
   m_Name: Support_9
   m_TagString: Untagged
@@ -262,6 +263,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 94783284}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &94783289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94783284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &200972374
 GameObject:
   m_ObjectHideFlags: 0
@@ -439,6 +454,7 @@ GameObject:
   - component: {fileID: 359589831}
   - component: {fileID: 359589830}
   - component: {fileID: 359589829}
+  - component: {fileID: 359589832}
   m_Layer: 0
   m_Name: Support_11
   m_TagString: Untagged
@@ -539,6 +555,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 359589827}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &359589832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359589827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &459291660
 GameObject:
   m_ObjectHideFlags: 0
@@ -551,6 +581,7 @@ GameObject:
   - component: {fileID: 459291664}
   - component: {fileID: 459291663}
   - component: {fileID: 459291662}
+  - component: {fileID: 459291665}
   m_Layer: 0
   m_Name: Support_4
   m_TagString: Untagged
@@ -651,6 +682,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 459291660}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &459291665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459291660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &543321409
 GameObject:
   m_ObjectHideFlags: 0
@@ -694,6 +739,7 @@ GameObject:
   - component: {fileID: 601713190}
   - component: {fileID: 601713189}
   - component: {fileID: 601713188}
+  - component: {fileID: 601713191}
   m_Layer: 0
   m_Name: Support_8
   m_TagString: Untagged
@@ -794,6 +840,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 601713186}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &601713191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601713186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &616276732
 GameObject:
   m_ObjectHideFlags: 0
@@ -806,6 +866,7 @@ GameObject:
   - component: {fileID: 616276736}
   - component: {fileID: 616276735}
   - component: {fileID: 616276734}
+  - component: {fileID: 616276737}
   m_Layer: 0
   m_Name: Support_3
   m_TagString: Untagged
@@ -906,6 +967,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 616276732}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &616276737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616276732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &630566333
 GameObject:
   m_ObjectHideFlags: 0
@@ -918,6 +993,7 @@ GameObject:
   - component: {fileID: 630566337}
   - component: {fileID: 630566336}
   - component: {fileID: 630566335}
+  - component: {fileID: 630566338}
   m_Layer: 0
   m_Name: Support_2
   m_TagString: Untagged
@@ -1018,6 +1094,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 630566333}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &630566338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 630566333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &672465994
 GameObject:
   m_ObjectHideFlags: 0
@@ -1568,6 +1658,7 @@ GameObject:
   - component: {fileID: 1106235753}
   - component: {fileID: 1106235752}
   - component: {fileID: 1106235751}
+  - component: {fileID: 1106235754}
   m_Layer: 0
   m_Name: Support_7
   m_TagString: Untagged
@@ -1668,6 +1759,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1106235749}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1106235754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1106235749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &1164178945
 GameObject:
   m_ObjectHideFlags: 0
@@ -1801,6 +1906,7 @@ GameObject:
   - component: {fileID: 1256135355}
   - component: {fileID: 1256135354}
   - component: {fileID: 1256135353}
+  - component: {fileID: 1256135356}
   m_Layer: 0
   m_Name: Support_0
   m_TagString: Untagged
@@ -1901,6 +2007,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1256135351}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1256135356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256135351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &1346751727
 GameObject:
   m_ObjectHideFlags: 0
@@ -1913,6 +2033,7 @@ GameObject:
   - component: {fileID: 1346751731}
   - component: {fileID: 1346751730}
   - component: {fileID: 1346751729}
+  - component: {fileID: 1346751732}
   m_Layer: 0
   m_Name: Support_1
   m_TagString: Untagged
@@ -2013,6 +2134,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1346751727}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1346751732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1346751727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &1348379409
 GameObject:
   m_ObjectHideFlags: 0
@@ -2025,6 +2160,7 @@ GameObject:
   - component: {fileID: 1348379413}
   - component: {fileID: 1348379412}
   - component: {fileID: 1348379411}
+  - component: {fileID: 1348379414}
   m_Layer: 0
   m_Name: Support_10
   m_TagString: Untagged
@@ -2125,6 +2261,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1348379409}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1348379414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348379409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &1403306016
 GameObject:
   m_ObjectHideFlags: 0
@@ -2137,6 +2287,7 @@ GameObject:
   - component: {fileID: 1403306020}
   - component: {fileID: 1403306019}
   - component: {fileID: 1403306018}
+  - component: {fileID: 1403306021}
   m_Layer: 0
   m_Name: Support_5
   m_TagString: Untagged
@@ -2237,6 +2388,77 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1403306016}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1403306021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403306016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
+--- !u!1001 &1449887737
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5823700304144970697, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6600623658154420595, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
+      propertyPath: m_Name
+      value: PF_Turret_Rapid
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 374c6ba29fb69ea4b9065368a821b03d, type: 3}
 --- !u!1 &1585337296
 GameObject:
   m_ObjectHideFlags: 0
@@ -2531,6 +2753,7 @@ GameObject:
   - component: {fileID: 1686938726}
   - component: {fileID: 1686938725}
   - component: {fileID: 1686938724}
+  - component: {fileID: 1686938727}
   m_Layer: 0
   m_Name: Support_6
   m_TagString: Untagged
@@ -2631,6 +2854,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1686938722}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1686938727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1686938722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 156b671903c87cc42b47213f493cf588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TurretSupport
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  occupiedColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!1 &1718554591
 GameObject:
   m_ObjectHideFlags: 0
@@ -3009,6 +3246,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2089667000}
+  - component: {fileID: 2089667001}
   m_Layer: 0
   m_Name: WaveManager
   m_TagString: Untagged
@@ -3031,6 +3269,38 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2089667001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089666999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 670059a7c4d82314aa5b0c2cc7423fed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveManager
+  gameManager: {fileID: 2042244692}
+  waypoints: {fileID: 200972376}
+  waves:
+  - enemyPrefab: {fileID: 1244013104063806277, guid: 0fb46e919cbb1834abd7addc1119ecd7, type: 3}
+    count: 6
+    spawnInterval: 1.2
+  - enemyPrefab: {fileID: 1244013104063806277, guid: 0fb46e919cbb1834abd7addc1119ecd7, type: 3}
+    count: 10
+    spawnInterval: 0.9
+  - enemyPrefab: {fileID: 1244013104063806277, guid: 4d3c6683e26c99c46b8cf1200c76752b, type: 3}
+    count: 10
+    spawnInterval: 0.6
+  - enemyPrefab: {fileID: 1244013104063806277, guid: 08a39700bb1896f4cb5cc66c3a9d3c31, type: 3}
+    count: 4
+    spawnInterval: 2
+  - enemyPrefab: {fileID: 1244013104063806277, guid: 4d3c6683e26c99c46b8cf1200c76752b, type: 3}
+    count: 20
+    spawnInterval: 0.35
+  timeBetweenWaves: 10
+  countdown: 5
 --- !u!1 &2111533250
 GameObject:
   m_ObjectHideFlags: 0
@@ -3117,3 +3387,4 @@ SceneRoots:
   - {fileID: 2042244691}
   - {fileID: 2089667000}
   - {fileID: 543321410}
+  - {fileID: 1449887737}
