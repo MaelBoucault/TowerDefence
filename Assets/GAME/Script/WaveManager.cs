@@ -1,47 +1,32 @@
 using System.Collections;
 using UnityEngine;
-// Une vague = quel ennemi, combien, et le temps entre deux apparitions.
-// [System.Serializable] permet de la remplir dans l'Inspector.
-[System.Serializable]
-public class Wave
-{
-    [SerializeField] private GameObject enemyPrefab;
-    [SerializeField] private int count = 5;
-    [SerializeField] private float spawnInterval = 1f;
-    public GameObject GetEnemyPrefab()
-    {
-        return enemyPrefab;
-    }
-    public int GetCount()
-    {
-        return count;
-    }
-    public float GetSpawnInterval()
-    {
-        return spawnInterval;
-    }
-}
-// Le WaveManager gère le compte à rebours entre les vagues et fait apparaître les ennemis.
 public class WaveManager : MonoBehaviour
 {
     // Références à glisser dans l'Inspector
     [SerializeField] private GameManager gameManager;
     [SerializeField] private Waypoints waypoints;
-    [SerializeField] private Wave[] waves;
-    [SerializeField] private float timeBetweenWaves = 10f;
-    [SerializeField] private float countdown = 5f;   // temps avant la toute première vague
+    
+    private LevelData level;         // le niveau joué, demandé au GameManager
+    private float countdown;         // rempli dans Start avec le temps avant la première vague
+
     // private : les autres scripts ne peuvent pas modifier ces variables directement
     private int currentWave = 0;     // nombre de vagues déjà lancées
     private int enemiesAlive = 0;
     private bool isSpawning = false;
-    // Getters : les autres scripts peuvent LIRE les valeurs
+    
+    private void Start()
+    {
+        level = gameManager.GetLevel();
+        countdown = level.GetFirstCountdown();
+    }
+    
     public int GetWaveNumber()
     {
         return currentWave;
     }
     public int GetWaveCount()
     {
-        return waves.Length;
+        return level.GetWaveCount();
     }
     public int GetEnemiesAlive()
     {
@@ -63,7 +48,7 @@ public class WaveManager : MonoBehaviour
         // On attend que la vague actuelle soit finie (plus d'apparition et plus d'ennemis)
         if (isSpawning || enemiesAlive > 0) return;
         // Toutes les vagues sont passées et tout le monde est mort : gagné !
-        if (currentWave >= waves.Length)
+        if (currentWave >= level.GetWaveCount())
         {
             gameManager.EndGame(true);
             return;
@@ -72,7 +57,7 @@ public class WaveManager : MonoBehaviour
         if (countdown <= 0f)
         {
             StartCoroutine(SpawnWave());
-            countdown = timeBetweenWaves;
+            countdown = level.GetTimeBetweenWaves();
         }
     }
     // Bouton "Lancer la vague" : on saute le compte à rebours
@@ -83,28 +68,34 @@ public class WaveManager : MonoBehaviour
     // Vrai quand on attend entre deux vagues (sert à l'UI)
     public bool IsWaiting()
     {
-        return !isSpawning && enemiesAlive == 0 && currentWave < waves.Length;
+        return !isSpawning && enemiesAlive == 0 && currentWave < level.GetWaveCount();
     }
     // Une coroutine peut "attendre" (yield) sans bloquer le jeu
     private IEnumerator SpawnWave()
     {
         isSpawning = true;
-        Wave wave = waves[currentWave];
+        WaveData wave = level.GetWave(currentWave);
         currentWave++;
-        for (int i = 0; i < wave.GetCount(); i++)
+        
+        // Une vague = plusieurs groupes, joués l'un après l'autre
+        foreach (WaveGroup group in wave.GetGroups())
         {
-            SpawnEnemy(wave.GetEnemyPrefab());
-            yield return new WaitForSeconds(wave.GetSpawnInterval());
+            for (int i = 0; i < group.GetCount(); i++)
+            {
+                SpawnEnemy(group.GetEnemy());
+                yield return new WaitForSeconds(group.GetSpawnInterval());
+            }
         }
+
         isSpawning = false;
     }
-    private void SpawnEnemy(GameObject prefab)
+    private void SpawnEnemy(EnemyData data)
     {
         Transform start = waypoints.GetPoint(0);
-        GameObject enemyObj = Instantiate(prefab, start.position, start.rotation);
-        // Le prefab ne connaît pas la scène : on lui donne les références dont il a besoin
+        GameObject enemyObj = Instantiate(data.GetPrefab(), start.position, start.rotation);
+        // Le prefab ne connaît pas la scène : on lui donne les références dont il a besoin, et ses stats
         Enemy enemy = enemyObj.GetComponent<Enemy>();
-        enemy.Init(gameManager, this, waypoints);
+        enemy.Init(gameManager, this, waypoints, data);
         enemiesAlive++;
     }
 }

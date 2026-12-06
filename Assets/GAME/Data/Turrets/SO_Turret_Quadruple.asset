@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e743d84b164c7434fbc61b48e107350b, type: 3}
+  m_Name: SO_Turret_Quadruple
+  m_EditorClassIdentifier: Assembly-CSharp::TurretData
+  turretName: Quadruple
+  cost: 220
+  buttonColor: {r: 1, g: 0.5645188, b: 0.035848916, a: 1}
+  prefab: {fileID: 2549582001120558232, guid: 309a44090c67f2b4093333abfd2dc1fa, type: 3}
+  range: 8
+  fireRate: 6
+  damage: 3
+  projectilePrefab: {fileID: 4551481546020812715, guid: 6a13cceffdb78164587c0b45fe6daab2, type: 3}

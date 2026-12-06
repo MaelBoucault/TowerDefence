@@ -4,13 +4,14 @@ using UnityEngine;
 // Il a besoin d'un Collider pour que les tourelles le détectent (Physics.OverlapSphere).
 // C'est un prefab : il ne peut pas avoir de références vers la scène dans l'Inspector,
 // c'est le WaveManager qui les lui donne avec Init() quand il le crée.
+// Ses stats ne sont plus écrites ici : elles viennent d'un asset EnemyData.
+
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] private float speed = 3f;
-    [SerializeField] private int health = 10;
-    [SerializeField] private int reward = 10;   // argent gagné quand on le tue
-    [SerializeField] private int damage = 1;    // vies perdues s'il arrive au bout
+    private EnemyData data;
+    private int health;
+    
     
     private GameManager gameManager;
     private WaveManager waveManager;
@@ -20,11 +21,14 @@ public class Enemy : MonoBehaviour
     private bool isDead = false;
     
     // Appelée par le WaveManager juste après avoir créé l'ennemi
-    public void Init(GameManager newGameManager, WaveManager newWaveManager, Waypoints newWaypoints)
+    public void Init(GameManager newGameManager, WaveManager newWaveManager, Waypoints newWaypoints, EnemyData newData)
     {
         gameManager = newGameManager;
         waveManager = newWaveManager;
         waypoints = newWaypoints;
+        
+        data = newData;
+        health = data.GetMaxHealth();
     }
     
     private void Update()
@@ -32,7 +36,7 @@ public class Enemy : MonoBehaviour
         Transform target = waypoints.GetPoint(waypointIndex);
         
         // On avance vers le point
-        transform.position = Vector3.MoveTowards(transform.position, target.position, speed * Time.deltaTime);
+        transform.position = Vector3.MoveTowards(transform.position, target.position, data.GetSpeed() * Time.deltaTime);
         transform.LookAt(target.position);
         
         // Arrivé au point ? On passe au suivant
@@ -62,7 +66,7 @@ public class Enemy : MonoBehaviour
     private void Die()
     {
         isDead = true;
-        gameManager.AddMoney(reward);
+        gameManager.AddMoney(data.GetReward());
         waveManager.EnemyRemoved();
         Destroy(gameObject);
     }
@@ -70,7 +74,7 @@ public class Enemy : MonoBehaviour
     private void ReachEnd()
     {
         isDead = true;
-        gameManager.LoseLife(damage);
+        gameManager.LoseLife(data.GetDamage());
         waveManager.EnemyRemoved();
         Destroy(gameObject);
     }
